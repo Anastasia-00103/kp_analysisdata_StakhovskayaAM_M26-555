@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+/autokz2019.csv
+/autokz2019_selected.csv
+/data/raw/
