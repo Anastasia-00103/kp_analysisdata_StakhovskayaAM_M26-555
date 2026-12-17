@@ -35,7 +35,7 @@
 
 ## Воспроизведение в VS Code на Windows
 
-1. Сохраните [исходный CSV курса](https://code.s3.yandex.net/high-education_higher-data-analytics/autokz2019.csv?etag=8366c71d33cc137ee3547c8c320a3940) как **data/raw/autokz2019.csv**. В локальном архиве проекта исходник уже вложен.
+1. Распакуйте ZIP из GitHub и откройте корень проекта в VS Code. [Исходный CSV](data/raw/autokz2019.csv) уже включён в архив. [Источник данных курса](https://code.s3.yandex.net/high-education_higher-data-analytics/autokz2019.csv?etag=8366c71d33cc137ee3547c8c320a3940).
 2. Из корня проекта установите зависимости в PowerShell.
 
 ~~~powershell

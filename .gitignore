@@ -4,4 +4,3 @@ __pycache__/
 *.pyc
 /autokz2019.csv
 /autokz2019_selected.csv
-/data/raw/
